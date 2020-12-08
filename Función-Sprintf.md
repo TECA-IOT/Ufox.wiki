@@ -1,0 +1,1 @@
+# Función #Sprintf" **para tramas compuestas**
