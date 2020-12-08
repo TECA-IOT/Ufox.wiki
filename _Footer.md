@@ -4,9 +4,10 @@
 # API
 
 _Constructor_
-Ufox::Ufox()
-Ufox::Ufox(bool _dbg,uint8_t _rst_ws)
-
+* **`Ufox::Ufox()`**
+* **`Ufox::Ufox(bool _dbg,uint8_t _rst_ws)`**  En caso requiera inicializar con modo depuración de modem
+Ejemplo: Ufox wisol; 
+         Ufox wisol(true,12);
 
 _debug mode_
 * **`void debug(bool _dbg)`** : enable or disable the debug prints at any time.
