@@ -1,6 +1,4 @@
-# API BIBLIOTECA UFOX-SIGFOX-SFM10RXXX
-# UFOX LIBRARY V1.2.1
-## Autor: Marco A. Caballero Moreno, Teca Perú S.A.C.
+# API
 
 _Constructor_
 * **`Tiny<M,DBG>::Tiny(M *modulo,DBG *debug, uint8_t _rst_ws, bool _dbg)`** : this library make use of class templates to be able to work with many diferente types of Serial devices. it could use USART, UART, software serials and virtual serial ports for debuging and controlling the Wisol Module.
