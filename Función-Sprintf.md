@@ -1,5 +1,3 @@
-
-float   c = -11.34563;
 la funcion standar en lenguaje C "sprintf" permite formatear cadenas de texto, en este caso lo usaremos para formatear las variables en formato hexadecimal, para luego enviar los datos al modulo wisol.
 
 ### modo se uso:
