@@ -1,4 +1,5 @@
-# Función #Sprintf" **para tramas compuestas**
-# Función #Sprintf" **para tramas compuestas**
-# Función #Sprintf" **para tramas compuestas**
-# Función #Sprintf" **para tramas compuestas**
+Función Sprintf
+
+la funcion standar en lenguaje C sprintf
+
+sdadas
