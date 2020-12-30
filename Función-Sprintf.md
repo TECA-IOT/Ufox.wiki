@@ -28,29 +28,49 @@ primero declaramos una buffer para el mensaje:
 
 ### mas ejemplos:
 
-gps:
-float flat, flon;//float=32bits=4bytes
-gps.f_get_position(&flat, &flon, &age);
-int16_t temperatura = wisol.TEMP();      //int=16bits=2bytes
-uint16_t bateria = wisol.VOLT();         //int=16bits=2bytes
-sprintf(buff,"%08lx%08lx%04x%04x",flat,flon,temperatura,bateria); 
+**gps:**
 
-adc:
-uint16_t  humedad_adc = analogRead(A0); //2bytes
-int   h_r = map(humedad_adc, AirValue, WaterValue, 0, 100);
-uint8_t   humedad_relativa = h_r;// 1 byte
-int16_t temperatura_w = wisol.TEMP();     //int=16bits=2bytes
-uint16_t bateria = wisol.VOLT();         //int=16bits=2bytes
-                                         //Total=7Bytes               
-sprintf(buff,"%04x%02x%04x%04x",humedad_adc,humedad_relativa,temperatura_w,bateria);  
+`float flat, flon;//float=32bits=4bytes`
 
-humedad:
-uint8_t  humedad = dht.readHumidity();// varia entre 0% hasta 100% un byte es suficiente
-int16_t temperatura_dht = dht.readTemperature()*10;//2bytes
-int16_t temperatura_w = wisol.TEMP();     //int=16bits=2bytes
-uint16_t bateria = wisol.VOLT();         //int=16bits=2bytes
-                                                 //Total=7Bytes                                                  
-sprintf(buff,"%02x%04x%04x%04x",humedad,temperatura_dht,temperatura_w,bateria); 
+`gps.f_get_position(&flat, &flon, &age);`
+
+`int16_t temperatura = wisol.TEMP();      //int=16bits=2bytes`
+
+`uint16_t bateria = wisol.VOLT();         //int=16bits=2bytes`
+
+`sprintf(buff,"%08lx%08lx%04x%04x",flat,flon,temperatura,bateria);`
+
+**adc:**
+
+`uint16_t  humedad_adc = analogRead(A0); //2bytes`
+
+`int   h_r = map(humedad_adc, AirValue, WaterValue, 0, 100);`
+
+`uint8_t   humedad_relativa = h_r;// 1 byte`
+
+`int16_t temperatura_w = wisol.TEMP();     //int=16bits=2bytes`
+
+`uint16_t bateria = wisol.VOLT();         //int=16bits=2bytes`
+
+`//Total=7Bytes`
+
+`sprintf(buff,"%04x%02x%04x%04x",humedad_adc,humedad_relativa,temperatura_w,bateria);`
+
+
+
+**humedad:**
+
+`uint8_t  humedad = dht.readHumidity();// varia entre 0% hasta 100% un byte es suficiente`
+
+`int16_t temperatura_dht = dht.readTemperature()*10;//2bytes`
+
+`int16_t temperatura_w = wisol.TEMP();     //int=16bits=2bytes`
+
+`uint16_t bateria = wisol.VOLT();         //int=16bits=2bytes`
+
+`//Total=7Bytes`
+
+`sprintf(buff,"%02x%04x%04x%04x",humedad,temperatura_dht,temperatura_w,bateria);`
 
 
 
