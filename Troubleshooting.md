@@ -10,4 +10,4 @@ si en tu scketch usaste la libreria LowPower y pusiste el Ufox en modo deeepslee
 `PORTS {} / {} => {}`
 
 significa que esta buscando un dispositivo arduino. de immediato presione el boton de reset en el Ufox.
-puede que necesite intentarlo un par de veces para darle el timing correcto.
+puede que necesite intentarlo un par de veces para darle el timing correcto. una ves instalado el nuevo scketch el Ufox volvera a su comportamiento habitual.
