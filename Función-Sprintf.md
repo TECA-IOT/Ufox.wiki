@@ -1,5 +1,12 @@
 la funcion standar en lenguaje C "sprintf" permite formatear cadenas de texto, en este caso lo usaremos para formatear las variables en formato hexadecimal, para luego enviar los datos al modulo wisol.
 
+```javascript
+sprintf(char* buffer, char* CadenaFormato, object Valor);
+/*           |             |                     \_ Lista de valores que se van a convertir en cadena
+             |             \_ cadena con la máscara de los valores a convertir
+             \_ Buffer donde devolveremos el resultado de los valores convertidos */
+```
+
 ### modo se uso:
 primero declaramos una buffer para el mensaje:
 
