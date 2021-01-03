@@ -1,4 +1,4 @@
-la función estandar en lenguaje C "sprintf" permite formatear cadenas de texto, en este caso lo usaremos para formatear las variables en formato hexadecimal, también lo usaremos para empaquetar multiples variables para luego enviar los datos al modulo wisol.
+la función estandar en lenguaje C "sprintf" permite formatear cadenas de texto, en este caso lo usaremos para formatear las variables en formato hexadecimal, también lo usaremos para empaquetar multiples variables y luego enviar los datos al modulo wisol.
 
 ```javascript
 sprintf(char* buffer, char* CadenaFormato, object Valor);
