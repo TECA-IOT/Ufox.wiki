@@ -24,8 +24,9 @@ todos los programadores usan 6 cables para quemar o flashear los chips atmega32u
 
 
 ### procedimiento (burn bootloader)
+Ufox esta basada en Arduino Leonardo, por lo tanto debemos instalar el bootloader de Leonardo.
 
-1. seleccionamos como objetivo la tarjeta Leonardo: `TOOLS>BOARDS>AVR>Arduino Leonardo`  o `herramientas>tarjetas>avr>leonardo`
+1. seleccionamos como objetivo la tarjeta Leonardo: `TOOLS>BOARDS>AVR>Arduino Leonardo`  o `herramientas>tarjetas>avr>Arduino Leonardo`
 1. seleccionamos el tipo de programador `TOOLS>PROGRAMMER>nombre_del_programador` o `herramientas>programador>nombre_del_programador`. _si se esta usando otro Ufox o un Leonardo como programador elegir Arduino as ISP (Atmega32u4)_
 1. flashear `TOOLS>BURN BOOTLOADER` o `herramientas>quemar bootloader`
 1. el proceso puede durar un minuto o dos.
