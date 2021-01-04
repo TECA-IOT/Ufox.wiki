@@ -14,42 +14,42 @@ more even, the other way around: softwareSerial for debug and hardwareSerial for
 `Tiny<HardwareSerial,SoftwareSerial> wisol(&Serial1,&mySerial,3,true);`
 many examples are included.
 
-_debug mode_
-* **`void debug(bool _dbg)`** : enable or disable the debug prints at any time.
+_modo depuración (debug)_
+* **`void debug(bool _dbg)`** : habilitar o des-habilitar la impresión de datos de depuración en cualquier momento.
 
 
-_Tiny begin_
-* **`void begin(uint16_t _baudio)`** the default baud rate for the wisol its 9600. reset will be pulsed.
+_Ufox begin_
+* **`void begin(uint16_t _baudio)`** la velocidad por defecto del wisol es de 9600. se pulsara el pin de reset.
 
 
-_sending commands_
-* **`String command(String _cmd)`** send a command to the module and wait for an answer up to 7 seconds. mostly for intrenal use.
+_enviando comandos al modulo_
+* **`String command(String _cmd)`** enviar un comando al modulo y esperar hasta 70 segundos por una respuesta. principalmente para uso interno de la librería.
 
-_sending commands and getting downlinks_
-* **`String command2(String _cmd)`** send a command to the module and wait for an answer up to 70 seconds. mostly for intrenal use in dowlinks.
+_enviar comandos y recibir downlinks_
+* **`String command2(String _cmd)`** enviar un comando al modulo y esperar hasta 70 segundos por una respuesta. principalmente para uso interno de la librería en casos de downlink (esperando respuestas del servidor).
 
-_get ID number_
-* **`String ID()`** return the module's ID.
+_obtener numero de ID_
+* **`String ID()`** devuelve el ID del modulo.
 
-_get PAC number_
-* **`String PAC()`** return the module's PAC.
+_obtener numero de PAC_
+* **`String PAC()`** devuelve el PAC del modulo.
 
-_get temperature_
-* **`uint16_t TEMP()`** return the module's temperature in celcius.
+_obtener temperatura_
+* **`uint16_t TEMP()`** devuelve la temperatura del modulo en celsius.
 
-_get module's supply voltage_
-* **`uint16_t VOLT()`** return the module's supply voltage in mV.
+_voltaje de alimentacion del modulo_
+* **`uint16_t VOLT()`** devuelve el voltaje de alimentación del modulo en mV.
 
-_Reset the module_
-* **`void RST()`** reboot or wakeup the module by pulsing the reset pin.
+_Resetar modulo_
+* **`void RST()`** reinicio o despiesta al modulo al pulsar a tierra el pin de reset.
 
-_put in deep sleep_
-* **`void SLEEP()`** put the module in deep sleep mode to save energy. 7uA are drawn in this mode. use `void RST()` to wake it up again.
+_poner el modulo a dormir_
+* **`void SLEEP()`** pone el modulo en sueño profundo para ahorrar energia. 7uA son usados en este modo.  use `void RST()` para despertar el modulo.
 
-_send Uplinks_
-* **`String SEND(uint32_t _dataint)`** recive an 32 bits integer, format it to hexadecimal and transmit it to the sigfox plataform.
+_enviar datos / Uplinks_
+* **`String SEND(uint32_t _dataint)`** recibe un entero de 32 bits, de da formato hexadecimal y lo transmite a la plataforma de sigfox.
 * **`String SEND(String _datastr)`** recive an hexadecimal formatted string (up to 12 bytes) and transmit it to the sigfox plataform.
 
-_query for Downlinks_
+_solicitar datos / Downlinks_
 * **`String SEND_RCV(uint32_t _dataint)`** recive an 32 bits integer, format it to hexadecimal and transmit it to the sigfox plataform, then wait up to 70 seconds for a downlink answer and return it as a hexadecima String.
 * **`String SEND_RCV(String _datastr)`** recive an hexadecimal formatted string (up to 12 bytes) and transmit it to the sigfox plataform, then wait up to 70 seconds for a downlink answer and return it as a hexadecima String.
