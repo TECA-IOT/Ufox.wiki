@@ -1,0 +1,1 @@
+[ManualUfoxR1.2.pdf](https://github.com/TECA-IOT/WisolModemDev/blob/master/Manual%20T%C3%A9cnico%20Ufox/manual%20ufox%20teca.pdf)
