@@ -30,7 +30,6 @@
 #include <Ufox.h>
 
 #define RXLED  17 
-#define LED  9 
 
 SoftwareSerial mySerial(4, 5); //(RX,TX)
 
@@ -99,3 +98,6 @@ void TASK(){
 }
 
 ```
+
+## Esquematico
+![Monitoring UFOX with external converter](https://github.com/TECA-IOT/ufox-schematics/blob/main/images/ufox-low-power.png)
