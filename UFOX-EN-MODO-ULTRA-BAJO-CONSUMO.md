@@ -100,4 +100,4 @@ void TASK(){
 ```
 
 ## Esquematico
-![Monitoring UFOX with external converter](https://github.com/TECA-IOT/Ufox/blob/master/image/ufox-lowepower.png)
+![Monitoring UFOX with external converter](https://github.com/TECA-IOT/Ufox/blob/master/image/ufox-lowpower.png)
