@@ -5,7 +5,7 @@ Para la activación de cuentas Sigfox en Perú porfavor contactarse a nuestros c
 
 # Extraer ID y PAC de Ufox
 
-![extraer id y pac de devkit ufox ](https://github.com/TECA-IOT/ufox-schematics/blob/main/extraer%20id%20y%20pac%20de%20devkit%20ufox%20(4).gif)
+![extraer id y pac de devkit ufox ](https://github.com/TECA-IOT/ufox-schematics/blob/main/inicio%20rapido%20ufox%20(1).gif)
 
 ## Activar contrato de conectividad Sigfox 
   ### Activación por Buy Sigfox
