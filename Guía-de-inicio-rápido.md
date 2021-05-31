@@ -21,6 +21,7 @@ Ejemplo:
 - Asunto: ACTIVACIÓN SIGFOX
 - NOMBRE Y APELLIDOS: Marco Antonio Caballero Moreno
 - DNI: 46818835
+- TELF: +51 999 888 777
 - CORREO: micorreo@gmail.com
 - DIRECCIÓN: Lince, Alberto Alexander 2244.Lima-Perú
 - ID y PAC: 00407A10 C33118E44A0CC25D
