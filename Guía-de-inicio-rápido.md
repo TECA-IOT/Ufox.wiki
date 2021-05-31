@@ -20,7 +20,7 @@ Adjuntando: Nombres y apellidos, DNI, dirección, número de celular.
 Ejemplo:
 - Asunto: ACTIVACIÓN SIGFOX
 - NOMBRE Y APELLIDOS: Marco Antonio Caballero Moreno
-- DNI: 46818835
+- DNI ó IDENTIFICACION: 46818835
 - TELF: +51 999 888 777
 - CORREO: micorreo@gmail.com
 - DIRECCIÓN: Lince, Alberto Alexander 2244.Lima-Perú
