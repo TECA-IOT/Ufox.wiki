@@ -29,7 +29,5 @@ Ejemplo:
 O comuníquese para mayor información a nuestro número de Whatsapp de
 Teca: (+51 983459021) [https://api.whatsapp.com/send?phone=51983459021&text=Informes%20TECA](https://api.whatsapp.com/send?phone=51983459021&text=Informes%20TECA)
 
-Al Enviarnos sus datos generaremos su cuenta de acceso a Sigfox Cloud
-[https://backend.sigfox.com/](https://backend.sigfox.com/)
 
 
