@@ -12,7 +12,7 @@
  - Ingresar a la pagina  Buy Sigfox, Activate my devkit, Seleccionar su País e introducir los códigos ID y PAC: `<link>` : <https://buy.sigfox.com/activate> 
  
  ### Activación por contrato directo:
- - Para el resto de Paises. Contactarse por nuestro correos:  <gerencia.tecaperu@gmail.com> ó   nuestra pagina web <https://teca.pe> ó redes sociales <https://www.facebook.com/TecaIoTPeru>
+ - Para el resto de Paises. Contactarse por nuestro correos:  <gerencia.tecaperu@gmail.com> ó   nuestra pagina web <https://teca.pe> ó redes sociales <https://www.facebook.com/TecaIoTPeru> para mayor información.
 
 Enviar su código ID y PAC a nuestro correo: gerencia.tecaperu@gmail.com
 Adjuntando: Nombres y apellidos, DNI, dirección, número de celular.
