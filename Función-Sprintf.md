@@ -79,6 +79,8 @@ primero declaramos una buffer para el mensaje:
 
 `sprintf(buff,"%02x%04x%04x%04x",humedad,temperatura_dht,temperatura_w,bateria);`
 
+# EJEMPLO 
 
+![](https://github.com/TECA-IOT/Ufox/blob/master/image/qwrw.PNG)
 
 
