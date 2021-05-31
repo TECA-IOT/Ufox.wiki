@@ -18,15 +18,15 @@ Enviar su código ID y PAC a nuestro correo: gerencia.tecaperu@gmail.com
 Adjuntando: Nombres y apellidos, DNI, dirección, número de celular.
 
 Ejemplo:
-Asunto: ACTIVACIÓN SIGFOX
-NOMBRE Y APELLIDOS: Marco Antonio Caballero Moreno
-DNI: 46818835
-CORREO: micorreo@gmail.com
-DIRECCIÓN: Lince, Alberto Alexander 2244.Lima-Perú
-ID y PAC: 00407A10 C33118E44A0CC25D
+- Asunto: ACTIVACIÓN SIGFOX
+- NOMBRE Y APELLIDOS: Marco Antonio Caballero Moreno
+- DNI: 46818835
+- CORREO: micorreo@gmail.com
+- DIRECCIÓN: Lince, Alberto Alexander 2244.Lima-Perú
+- ID y PAC: 00407A10 C33118E44A0CC25D
+
 O comuníquese para mayor información a nuestro número de Whatsapp de
-Teca: (+51 983459021)
-[https://api.whatsapp.com/send?phone=51983459021&text=Informes%20TECA](https://api.whatsapp.com/send?phone=51983459021&text=Informes%20TECA)
+Teca: (+51 983459021) [https://api.whatsapp.com/send?phone=51983459021&text=Informes%20TECA](https://api.whatsapp.com/send?phone=51983459021&text=Informes%20TECA)
 
 Al Enviarnos sus datos generaremos su cuenta de acceso a Sigfox Cloud
 [https://backend.sigfox.com/](https://backend.sigfox.com/)
