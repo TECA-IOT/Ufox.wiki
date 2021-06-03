@@ -31,7 +31,7 @@ primero declaramos una buffer para el mensaje:
 `Serial.println(buff);`
 
 ### finalmente llamammos al objeto wisol:
-`Serial.println(wisol.SEND(buff));`
+`wisol.SEND(buff);`
 
 ### mas ejemplos:
 
