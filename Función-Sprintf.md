@@ -83,7 +83,7 @@ primero declaramos una buffer para el mensaje:
 
 Enviar datos de sensor de temperatura ambiente,humedad ambiente, bateria, temperatura de chip. Cada vez que es presionado el botón 13 (ubicado al lado derecho).
 
-##Esquematicos:
+## Esquemáticos:
 
 ![ufox con sensor dht](https://github.com/TECA-IOT/ufox-schematics/blob/main/images/ufox%20con%20sensor%20dht.png)
 
