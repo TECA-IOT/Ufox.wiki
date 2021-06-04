@@ -170,6 +170,8 @@ void loop() {
 }
 ```
 
+
+![ufox con sensor dht](https://github.com/TECA-IOT/ufox-schematics/blob/main/images/ufox%20con%20sensor%20dht.png)
 ![Enviar multiples datos con ufox](https://github.com/TECA-IOT/ufox-schematics/blob/main/funcion%20sprintf%20ufox.gif)
 
 
