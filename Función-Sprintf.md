@@ -84,8 +84,10 @@ primero declaramos una buffer para el mensaje:
 Enviar datos de sensor de temperatura ambiente,humedad ambiente, bateria, temperatura de chip. Cada vez que es presionado el botón 13 (ubicado al lado derecho).
 
 ##Esquematicos:
-- 
 
+![ufox con sensor dht](https://github.com/TECA-IOT/ufox-schematics/blob/main/images/ufox%20con%20sensor%20dht.png)
+
+## Código
 ```javascript
 /*
 Derechos Reservados "Teca" 2020, autor Marco A. Caballero Rev.1.2
@@ -171,7 +173,6 @@ void loop() {
 ```
 
 
-![ufox con sensor dht](https://github.com/TECA-IOT/ufox-schematics/blob/main/images/ufox%20con%20sensor%20dht.png)
 ![Enviar multiples datos con ufox](https://github.com/TECA-IOT/ufox-schematics/blob/main/funcion%20sprintf%20ufox.gif)
 
 
