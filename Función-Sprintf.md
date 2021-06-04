@@ -170,6 +170,6 @@ void loop() {
 }
 ```
 
-![](https://github.com/TECA-IOT/Ufox/blob/master/image/qwrw.PNG)
+![Enviar multiples datos con ufox](https://github.com/TECA-IOT/ufox-schematics/blob/main/funcion%20sprintf%20ufox.gif)
 
 
