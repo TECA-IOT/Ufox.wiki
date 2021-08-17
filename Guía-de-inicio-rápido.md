@@ -1,9 +1,10 @@
 # Guía PDF inicio rápido UFOX DEVKIT PDF
 
+
 [https://github.com/TECA-IOT/ufox-schematics/blob/main/Guia%20Inicio%20Rapido%20Ufox-%20Teca2.pdf](https://github.com/TECA-IOT/ufox-schematics/blob/main/Guia%20Inicio%20Rapido%20Ufox-%20Teca2.pdf)
 
 # Extraer ID y PAC de Ufox
-
+- Conecte su devkit al puerto USB de su PC y  siga las instrucciones:
 ![extraer id y pac de devkit ufox ](https://github.com/TECA-IOT/ufox-schematics/blob/main/inicio%20rapido%20ufox%20(1).gif)
 
 
