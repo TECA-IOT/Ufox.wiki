@@ -6,14 +6,16 @@
 
 ![extraer id y pac de devkit ufox ](https://github.com/TECA-IOT/ufox-schematics/blob/main/inicio%20rapido%20ufox%20(1).gif)
 
-## 1) Activar contrato de conectividad llenando formulario
+
+##  Activar contrato de conectividad Sigfox 
+
+### 1) Activar contrato de conectividad llenando formulario
 - Ingrese a este enlace:   `<link>` : <http://activate.teca.pe/activate.html>
 
-## 2) Activar contrato de conectividad Sigfox 
-  ### Activación por Buy Sigfox
+### 2) Activación por Buy Sigfox
  - SÓLO DISPONIBLE EN PAISES DE: Colombia, Ecuador, Uruguay, Costa Rica, El Salvador, Panamá, 
  - Ingresar a la pagina  Buy Sigfox, Activate my devkit, Seleccionar su País e introducir los códigos ID y PAC: `<link>` : <https://buy.sigfox.com/activate> 
- 
+
  ### 3)Activación por contrato directo:
  - Para el resto de Países. Contactarse por nuestro correos:  <gerencia.tecaperu@gmail.com> ó   nuestra pagina web <https://teca.pe> ó redes sociales <https://www.facebook.com/TecaIoTPeru> para mayor información.
 
