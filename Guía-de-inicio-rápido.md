@@ -9,7 +9,7 @@
 
 ##  Activación de conectividad Sigfox 
 
-### 1) Activar contrato directo llenando formulario
+### 1) Activación por contrato directo llenando formulario
 - Ingrese a este enlace:   `<link>` : <http://activate.teca.pe/activate.html>
 
 ### 2) Activación por pagina Buy Sigfox
