@@ -8,7 +8,7 @@
 ![extraer id y pac de devkit ufox ](https://github.com/TECA-IOT/ufox-schematics/blob/main/inicio%20rapido%20ufox%20(1).gif)
 
 
-##  Activación de conectividad Sigfox 
+##  Modos de activación de conectividad Sigfox 
 
 ### 1) Activación por contrato directo llenando formulario
 - Ingrese a este enlace:   `<link>` : <http://activate.teca.pe/activate.html>
